@@ -1,0 +1,1 @@
+document.querySelector('footer').innerText = "Fábrica de Robots ©" + new Date().getFullYear() + " - Todos los derechos reservados.";
